@@ -1,0 +1,338 @@
+[
+  {
+    "Group": "services_title",
+    "Mark": "R",
+    "Name": "Reddit",
+    "Hint": "onion_v3",
+    "Url": "https://www.reddittorjg6rue252oqsxryoxengawnmo46qy4kyii5wtqnwfj4ooad.onion/"
+  },
+  {
+    "Group": "services_title",
+    "Mark": "PM",
+    "Name": "Proton Mail",
+    "Hint": "onion_v3",
+    "Url": "https://protonmailrmez3lotccipshtkleegetolb73fuirgj7r4o4vfu7ozyd.onion/"
+  },
+  {
+    "Group": "services_title",
+    "Mark": "TE",
+    "Name": "Tor Ecosystem",
+    "Hint": "official_directory",
+    "Url": "https://onion.torproject.org/"
+  },
+  {
+    "Group": "services_title",
+    "Mark": "A",
+    "Name": "Ahmia",
+    "Hint": "onion_search",
+    "Url": "https://ahmia.fi/"
+  },
+  {
+    "Group": "services_title",
+    "Mark": "SD",
+    "Name": "SecureDrop",
+    "Hint": "public_sources",
+    "Url": "https://securedrop.org/directory/"
+  },
+  {
+    "Group": "services_title",
+    "Mark": "f",
+    "Name": "Facebook",
+    "Hint": "onion_v3",
+    "Url": "https://facebookwkhpilnemxj7asaniu7vnjjbiltxjqhye3mhbshg7kx5tfyd.onion/"
+  },
+  {
+    "Group": "services_title",
+    "Mark": "DD",
+    "Name": "DuckDuckGo",
+    "Hint": "search_engine",
+    "Url": "https://duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion/"
+  },
+  {
+    "Group": "services_title",
+    "Mark": "T",
+    "Name": "Tor Project",
+    "Hint": "onion_v3",
+    "Url": "http://2gzyxa5ihm7nsggfxnu52rck2vv4rvmdlkiu3zzui5du4xyclen53wid.onion/"
+  },
+  {
+    "Group": "services_title",
+    "Mark": "TB",
+    "Name": "Tor Blog",
+    "Hint": "onion_v3",
+    "Url": "http://pzhdfe7jraknpj2qgu5cz2u3i4deuyfwmonvzu5i3nyw4t4bmg7o5pad.onion/"
+  },
+  {
+    "Group": "services_title",
+    "Mark": "PM",
+    "Name": "Proton Mail",
+    "Hint": "public_web",
+    "Url": "https://mail.proton.me/"
+  },
+  {
+    "Group": "services_title",
+    "Mark": "R",
+    "Name": "Reddit",
+    "Hint": "public_web",
+    "Url": "https://www.reddit.com/"
+  },
+  {
+    "Group": "services_title",
+    "Mark": "TM",
+    "Name": "Tor Metrics",
+    "Hint": "tor_stats",
+    "Url": "https://metrics.torproject.org/"
+  },
+  {
+    "Group": "news_title",
+    "Mark": "BBC",
+    "Name": "BBC News",
+    "Hint": "onion_v3",
+    "Url": "https://www.bbcnewsd73hkzno2ini43t4gblxvycyac5aw4gnv7t2rccijh7745uqd.onion/"
+  },
+  {
+    "Group": "news_title",
+    "Mark": "DW",
+    "Name": "Deutsche Welle",
+    "Hint": "onion_v3",
+    "Url": "https://dwnewsgngmhlplxy6o2twtfgjnrnjxbegbwqx6wnotdhkzt562tszfid.onion/"
+  },
+  {
+    "Group": "news_title",
+    "Mark": "taz",
+    "Name": "taz.gazete",
+    "Hint": "onion_v3",
+    "Url": "http://gazetexylfrnqwaf6ymxgq5kpnx2xg6rahs2w3hbz2zxo4hgjcbcwuqd.onion/"
+  },
+  {
+    "Group": "news_title",
+    "Mark": "RF",
+    "Name": "Radio Free Europe / Radio Liberty",
+    "Hint": "onion_v3",
+    "Url": "https://rferlo2zxgv23tct66v45s5mecftol5vod3hf4rqbipfp46fqu2q56ad.onion/"
+  },
+  {
+    "Group": "news_title",
+    "Mark": "NYT",
+    "Name": "The New York Times",
+    "Hint": "public_web",
+    "Url": "https://www.nytimes.com/"
+  },
+  {
+    "Group": "news_title",
+    "Mark": "PP",
+    "Name": "ProPublica",
+    "Hint": "public_web",
+    "Url": "https://www.propublica.org/"
+  },
+  {
+    "Group": "news_title",
+    "Mark": "PT",
+    "Name": "ProPublica Tips",
+    "Hint": "secure_contact",
+    "Url": "https://www.propublica.org/tips/"
+  },
+  {
+    "Group": "news_title",
+    "Mark": "taz",
+    "Name": "taz.de",
+    "Hint": "public_web",
+    "Url": "https://taz.de/"
+  },
+  {
+    "Group": "news_title",
+    "Mark": "BBC",
+    "Name": "BBC News",
+    "Hint": "public_web",
+    "Url": "https://www.bbc.com/news"
+  },
+  {
+    "Group": "news_title",
+    "Mark": "DW",
+    "Name": "Deutsche Welle",
+    "Hint": "public_web",
+    "Url": "https://www.dw.com/"
+  },
+  {
+    "Group": "news_title",
+    "Mark": "RF",
+    "Name": "RFE/RL",
+    "Hint": "public_web",
+    "Url": "https://www.rferl.org/"
+  },
+  {
+    "Group": "news_title",
+    "Mark": "NT",
+    "Name": "NYT Tips",
+    "Hint": "secure_contact",
+    "Url": "https://www.nytimes.com/tips"
+  },
+  {
+    "Group": "news_title",
+    "Mark": "CT",
+    "Name": "Current Time",
+    "Hint": "onion_v3",
+    "Url": "https://www.currtv242aqatxhyqfyh3mtq2ubzxz7crvj7aon3zccrnwatc5gugvqd.onion/"
+  },
+  {
+    "Group": "ai_title",
+    "Mark": "O",
+    "Name": "Obscurify AI",
+    "Hint": "ai_chat",
+    "Url": "https://obscurizgk4wr5bg5fatq5tedqszcjrbgkot6qw7tnip74bakp6oztid.onion/"
+  },
+  {
+    "Group": "ai_title",
+    "Mark": "V",
+    "Name": "Venice AI",
+    "Hint": "ai_chat",
+    "Url": "https://venice.ai/"
+  },
+  {
+    "Group": "ai_title",
+    "Mark": "O",
+    "Name": "Obscurify AI",
+    "Hint": "ai_chat",
+    "Url": "https://obscurify.ai/"
+  },
+  {
+    "Group": "ai_title",
+    "Mark": "D",
+    "Name": "Duck.ai",
+    "Hint": "ai_chat",
+    "Url": "https://duck.ai/"
+  },
+  {
+    "Group": "ai_title",
+    "Mark": "L",
+    "Name": "Lumo by Proton",
+    "Hint": "ai_chat",
+    "Url": "https://lumo.proton.me/"
+  },
+  {
+    "Group": "downloads_title",
+    "Mark": "TB",
+    "Name": "Tor Browser",
+    "Hint": "desktop_platforms",
+    "Url": "https://www.torproject.org/download/"
+  },
+  {
+    "Group": "downloads_title",
+    "Mark": "T",
+    "Name": "Tails",
+    "Hint": "portable_os",
+    "Url": "https://tails.net/install/"
+  },
+  {
+    "Group": "downloads_title",
+    "Mark": "O",
+    "Name": "Orbot",
+    "Hint": "mobile_apps",
+    "Url": "https://orbot.app/es/download/"
+  },
+  {
+    "Group": "downloads_title",
+    "Mark": "OS",
+    "Name": "OnionShare",
+    "Hint": "share_host",
+    "Url": "https://onionshare.org/"
+  },
+  {
+    "Group": "downloads_title",
+    "Mark": "CB",
+    "Name": "Ceno Browser",
+    "Hint": "official_download",
+    "Url": "https://ceno.app/es/download/"
+  },
+  {
+    "Group": "downloads_title",
+    "Mark": "T",
+    "Name": "Tor Project",
+    "Hint": "official_download",
+    "Url": "https://www.torproject.org/"
+  },
+  {
+    "Group": "downloads_title",
+    "Mark": "W",
+    "Name": "Whonix",
+    "Hint": "official_download",
+    "Url": "https://www.whonix.org/wiki/Download"
+  },
+  {
+    "Group": "downloads_title",
+    "Mark": "OB",
+    "Name": "Onion Browser",
+    "Hint": "mobile_apps",
+    "Url": "https://onionbrowser.com/"
+  },
+  {
+    "Group": "downloads_title",
+    "Mark": "TE",
+    "Name": "Tor Expert Bundle",
+    "Hint": "official_download",
+    "Url": "https://www.torproject.org/download/tor/"
+  },
+  {
+    "Group": "anticensorship_title",
+    "Mark": "TB",
+    "Name": "Tor Bridges",
+    "Hint": "request_bridges",
+    "Url": "https://bridges.torproject.org/"
+  },
+  {
+    "Group": "anticensorship_title",
+    "Mark": "G",
+    "Name": "GetTor",
+    "Hint": "alternative_downloads",
+    "Url": "https://support.torproject.org/tor-browser/getting-started/downloading/"
+  },
+  {
+    "Group": "anticensorship_title",
+    "Mark": "P",
+    "Name": "Psiphon",
+    "Hint": "anti_censorship",
+    "Url": "https://psiphon.ca/"
+  },
+  {
+    "Group": "anticensorship_title",
+    "Mark": "C",
+    "Name": "Ceno",
+    "Hint": "p2p_web",
+    "Url": "https://ceno.app/"
+  },
+  {
+    "Group": "anticensorship_title",
+    "Mark": "OP",
+    "Name": "OONI Probe",
+    "Hint": "measure_censorship",
+    "Url": "https://ooni.org/install/all/"
+  },
+  {
+    "Group": "anticensorship_title",
+    "Mark": "OS",
+    "Name": "Onion Services",
+    "Hint": "tor_setup",
+    "Url": "https://community.torproject.org/onion-services/setup/"
+  },
+  {
+    "Group": "anticensorship_title",
+    "Mark": "TB",
+    "Name": "Tor Bridges",
+    "Hint": "request_bridges",
+    "Url": "http://yq5jjvr7drkjrelzhut7kgclfuro65jjlivyzfmxiq2kyv5lickrl4qd.onion/"
+  },
+  {
+    "Group": "anticensorship_title",
+    "Mark": "S",
+    "Name": "Snowflake",
+    "Hint": "anti_censorship",
+    "Url": "https://snowflake.torproject.org/"
+  },
+  {
+    "Group": "anticensorship_title",
+    "Mark": "TS",
+    "Name": "Tor Support",
+    "Hint": "tor_setup",
+    "Url": "https://support.torproject.org/"
+  }
+]

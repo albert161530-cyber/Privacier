@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="164" height="314" viewBox="0 0 164 314">
+ <defs>
+  <linearGradient id="gradient" x2="0.24" y2="1"><stop stop-color="#0f1726"/><stop offset=".67" stop-color="#132944"/><stop offset="1" stop-color="#194657"/></linearGradient>
+  <g id="ring" fill="none" stroke="#6cddcd" stroke-width="0.7">
+   <ellipse rx="98" ry="70"/><ellipse rx="105" ry="77"/><ellipse rx="112" ry="84"/><ellipse rx="119" ry="91"/><ellipse rx="126" ry="98"/><ellipse rx="133" ry="105"/><ellipse rx="140" ry="112"/><ellipse rx="147" ry="119"/><ellipse rx="154" ry="126"/><ellipse rx="161" ry="133"/><ellipse rx="168" ry="140"/><ellipse rx="175" ry="147"/>
+  </g>
+ </defs>
+ <rect width="164" height="314" fill="url(#gradient)"/>
+ <use xlink:href="#ring" transform="translate(7 -105) rotate(25)" opacity=".18"/>
+ <use xlink:href="#ring" transform="translate(140 342) rotate(-32)" opacity=".48"/>
+ <use xlink:href="#ring" transform="translate(-56 327) rotate(50)" opacity=".31"/>
+ <g transform="translate(82 109)">
+  <circle r="53" stroke="#65e7c7" stroke-width=".6" opacity=".22" fill="none"/>
+  <circle r="43" stroke="#65e7c7" stroke-width=".7" opacity=".48" fill="none"/>
+  <circle cx="43" r="2.4" fill="#65e7c7"/><circle cx="-42.4" cy="31.8" r="2.2" fill="#65e7c7"/>
+  <g transform="translate(-37.5 -37.5) scale(.586)">
+   <path d="M64 18 C84 33 104 32 104 32 L104 58 Q104 92 64 111 Q24 92 24 58 L24 32 Q45 32 64 18Z" fill="#65e7c7"/>
+   <path d="M64 31 Q78 41 92 42 V58 Q92 83 64 98 Q36 83 36 58 V42 Q50 41 64 31Z" fill="#102037"/>
+   <path d="M64 44 C68 52 81 56 81 67 A17 17 0 1 1 47 67 C47 56 60 52 64 44Z" fill="#65e7c7"/>
+   <circle cx="64" cy="68" r="6" fill="#102037"/>
+  </g>
+ </g>
+ <text x="83.2" y="191" text-anchor="middle" style="font-family:DejaVu Sans;font-weight:bold;font-size:12px;letter-spacing:2.2px;fill:#f2fffe">PRIVACIER</text>
+ <rect width="23" height="1.5" x="70.5" y="203" rx=".75" fill="#65e7c7"/>
+</svg>
