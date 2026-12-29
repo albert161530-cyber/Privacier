@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Product>Privacier</Product>
+    <AssemblyName>Privacier</AssemblyName>
+    <Version>3.10.0</Version>
+    <ApplicationIcon>Privacier.ico</ApplicationIcon>
+    <ApplicationHighDpiMode>SystemAware</ApplicationHighDpiMode>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Art.png" LogicalName="Privacier.Art.png" />
+    <EmbeddedResource Include="Flags.zip" LogicalName="Privacier.Flags.zip" />
+    <Content Include="locales/*.json;data/*.json;data/Unicode.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" ExcludeFromSingleFile="true" />
+  </ItemGroup>
+</Project>

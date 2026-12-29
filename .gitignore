@@ -1,0 +1,6 @@
+dist/
+desktop/obj/
+desktop/bin/
+*.exe
+*.log
+.vs/
